@@ -15,4 +15,4 @@ Windows users can get the executable from [Aard website](http://aarddict.org/1).
 Download the dictionaries from [this page](https://github.com/yogiks/offline-kn-wiktionary/wiki/Dictionaries).
 
 ## Demo of Indic dictionaries on Ubuntu 14.04
-![](http://i.imgur.com/zcqdhfc.gifv)
+![](http://i.imgur.com/zcqdhfc.gif)
