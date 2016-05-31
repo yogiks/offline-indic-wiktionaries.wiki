@@ -1,0 +1,124 @@
+**These are dictionaries for** `old Aard`_ **in Aar format. Dictionaries for new** `Aard 2`_ **beta in Slob format are availble at** `slob repo wiki`_.
+
+
+.. _Aard 2: http://aarddict.org
+.. _old Aard: http://aarddict.org/1/
+.. _slob repo wiki: https://github.com/itkach/slob/wiki/Dictionaries#id52
+.. _issue tracker: https://github.com/yogiks/offline-kn-wiktionary/issues
+When adding new links:
+
+- Verify that your link works
+
+- Add sha1sum
+
+
+Please report issues with downloads at this repo's `issue tracker`_.
+
+
+.. contents:: Table of Contents
+   :depth: 2
+
+How To Download?
+================
+All the dictionary files are hosted on google drive and can be downloaded easily with any web browser.
+
+Wiktionary
+==========
+
+Bengali
+--------------
+:file: bnwiktionary-26052016.aar
+:size: 2M
+:sha1: 21d2019c3545fced25725b0d5d23da58b4efd12a
+:url: https://goo.gl/Myzbtv
+
+Gujarathi
+--------------
+:file: guwiktionary-26052016.aar
+:size: 472K
+:sha1: a6622b30d12da3275c463eaec9fd0bd2b1407d59
+:url: https://goo.gl/bP8WmK
+
+Hindi
+--------------
+:file: hiwiktionary-26052016.aar
+:size: 62M
+:sha1: 40dc43ba0c79b42ae9809a875dfcd9db45b4692d
+:url: https://goo.gl/MhFbwl
+
+Kannada
+--------------
+:file: knwiktionary-26052016.aar
+:size: 64M
+:sha1: eeb74075599f126fe3e1cff158f7d23dcbfc665e
+:url: https://goo.gl/BgVB3M
+
+Malayalam
+--------------
+:file: mlwiktionary-26052016.aar
+:size: 38M
+:sha1: 5a388e23af4ec4a31f100d09326465a37a20f8ee
+:url: https://goo.gl/TQuRfE
+
+Marathi
+--------------
+:file: mrwiktionary-26052016.aar
+:size: 1.1M
+:sha1: 39ba6fa8eb51c877a01e6072fab2ab3ace5b06e9
+:url: https://goo.gl/TPjbWe
+
+Nepali
+--------------
+:file: newiktionary-26052016.aar
+:size: 3.8M
+:sha1: a1c99e94c5ada211614d7d23bcdf7aa5e33f6adc
+:url: https://goo.gl/ZZf3hp
+
+Odiya
+--------------
+:file: orwiktionary-26052016.aar
+:size: 68M
+:sha1: f030f3c25764914751d5c56c6f91fa7d01c9c05f
+:url: https://goo.gl/TIF3DV
+
+Punjabi
+--------------
+:file: pawiktionary-26052016.aar
+:size: 280K
+:sha1: 213133b9119441c91f0e611a56aa3b76edeaba6b
+:url: https://goo.gl/ox08ht
+
+Sanskrit
+--------------
+:file: sawiktionary-26052016.aar
+:size: 163M
+:sha1: fd979a3778ea9d3283d3c1ad3b439d80ace4c1fe
+:url: https://goo.gl/Gh9XA4
+
+Sindhi
+--------------
+:file: sdwiktionary-26052016.aar
+:size: 1.3M
+:sha1: 77caaf1b2032c10254a1de5393b423b13b74bfb2
+:url: https://goo.gl/w8zzW7
+
+Tamil
+--------------
+:file: tawiktionary-26052016.aar
+:size: 188M
+:sha1: 531832446178ba6d2071fed1d53dd6dea27871ba
+:url: https://goo.gl/jerXbk
+
+Telugu
+--------------
+:file: tewiktionary-26052016.aar
+:size: 81M
+:sha1: f95776fcd98bc356348c849505a85e606935810f
+:url: https://goo.gl/IxqtX4
+
+Urdu
+--------------
+:file: urwiktionary-26052016.aar
+:size: 1.8M
+:sha1: cf33164840cd1e42918668e3797be2a732e8dff6
+:url: https://goo.gl/X6V65E
